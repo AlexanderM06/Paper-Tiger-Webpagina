@@ -1,0 +1,513 @@
+body{
+	font-family: 'Inter', sans-serif;
+	font-weight: 300;
+}
+
+
+/*header opmaak */
+
+header{
+	display: flex;
+	justify-content: space-between;
+	flex-basis: 100px;
+}
+
+header div{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding-left: 25px;
+	padding-right: 25px;
+}
+
+header img{
+	padding-right: 25px;
+}
+
+header ul{
+	display: flex;
+	width:100%;
+	justify-content: space-between;
+}
+
+header li{
+	list-style-type: none;
+	padding-right: 25px;
+}
+
+header a{
+	text-decoration: none;
+	color: black;
+}
+
+@keyframes strike{
+   0%     { transform-origin:  0% 50%;transform:scaleX(0); }
+   50%    { transform-origin:  0% 50%;transform:scaleX(1);  }
+   50.01% { transform-origin:100% 50%;transform:scaleX(1);  }
+   100%   { transform-origin:100% 50%;transform:scaleX(0);  }
+}
+
+header a{
+	position: relative;
+}
+
+header a:hover:after {
+	content: ' ';
+	position: absolute;
+	top: 50%;
+	left: 0;
+	width: 100%;
+	height: 3px;
+	background: none;
+	animation: strike .75s ease-in-out forwards;
+ }
+
+header li:nth-child(1) a:hover:after {
+	background: lime;
+}
+
+header li:nth-child(2) a:hover:after {
+	background: blue;
+}
+
+header li:nth-child(3) a:hover:after {
+	background: red;
+}
+
+header li:nth-child(4) a:hover:after {
+	background: orange;
+}
+
+header li:nth-child(5) a:hover:after {
+	background: purple;
+}
+
+/*Section 1 Opmaak */
+main section:nth-child(1){
+	margin-bottom: 5%;
+	padding-left: 38%;
+	padding-right: 38%;
+}
+
+@keyframes animatie1{
+    0% {
+        transform: translateX(-650px);
+    }
+
+    50% {
+        transform: translateX(600px); 
+    }
+    100% {
+        transform: translateX(0px) scale(0.8);
+    }
+}
+
+main section:nth-child(1) figure{
+    margin: 0 auto;
+    animation: animatie1 4s 1 ease-in-out forwards; 
+}
+
+
+
+@keyframes animatie2{
+	0%{
+		transform: translateY(100px);
+		opacity: 0;
+	}
+
+	100%{
+		transform: translateY(0px);
+		opacity: 1;
+	}
+}
+
+
+main section:nth-child(1) div{
+	display: flex;
+	justify-content: space-around;
+	flex-basis: 10%;
+	font-size: 20px;
+	padding-left: 10%;
+	padding-right: 10%;
+	animation: animatie2 3s 1 backwards;
+	animation-delay: 4s;
+}
+
+
+main section:nth-child(1) hr{
+	rotate: 90°;
+	height: 50%;
+	width: 25%;
+	background-color: orangered;
+}
+
+/*Section 2 Opmaak */
+/*Grote Titel */
+main section:nth-child(2) h1{
+	font-weight: 900;
+	padding-left: 25%;
+	padding-right: 25%;
+	font-size: 50px;
+	line-height: 75px;
+}
+
+/* Lijn + Tussentitel */
+main section:nth-child(2) div{
+	display: flex;
+	padding-right: 50%;
+}
+
+main section:nth-child(2) hr{
+	rotate: 90°;
+	height: 3px;
+	width: 20%;
+	background-color: orangered;
+	margin-right: 25px;
+}
+
+main section:nth-child(2) p{
+	padding-left: 37%;
+	margin-right: 25%;
+	margin-bottom: 1%;
+	font-weight: 500;
+}
+
+/*Section 3 Opmaak */
+main section:nth-child(3){
+	display: flex;
+	flex-flow: row wrap;
+	justify-content: center;
+	align-content: center;
+	padding-left: 20%;
+	padding-right: 20%;
+	margin-bottom: 5%;
+} 
+
+main section:nth-child(3) div{
+	border: 1px solid black;
+	max-width: 300px;
+	padding-left: 10px;
+	padding-top: 10px;
+	padding-bottom: 40px;
+	margin-right: 20px;
+	margin-top: 35px;
+	margin-bottom: 35px;
+}
+
+main section:nth-child(3) div:nth-child(1){
+	animation: A3D1 6s linear infinite;
+}
+
+@keyframes A3D1{
+    0% {
+        background-color: white;
+    }
+    25% {
+        background-color: rgb(255, 0, 0, 0.3);
+    }
+    50% {
+        background-color: rgb(0, 255, 0, 0.3);
+    }
+    75% {
+        background-color: rgb(0, 0, 255, 0.3);
+    }
+    100% {
+        background-color: white;
+    }
+}
+
+main section:nth-child(3) div:nth-child(2){
+	animation: A3D2 6s linear infinite;
+}
+
+@keyframes A3D2{
+    0% {
+        background-color: white;
+    }
+    25% {
+        background-color: rgb(0, 255, 0, 0.3);
+    }
+    50% {
+        background-color: rgb(255, 0, 0, 0.3);
+    }
+    75% {
+        background-color: rgb(0, 255, 0, 0.3);
+    }
+    100% {
+        background-color: white;
+    }
+}
+
+main section:nth-child(3) div:nth-child(3){
+	animation: A3D3 6s linear infinite;
+}
+
+@keyframes A3D3{
+    0% {
+        background-color: white;
+    }
+    25% {
+        background-color: rgb(0, 0, 255, 0.3);
+    }
+    50% {
+        background-color: rgb(0, 255, 0, 0.3);
+    }
+    75% {
+        background-color: rgb(255, 0, 0, 0.3);
+    }
+    100% {
+        background-color: white;
+    }
+}
+
+main section:nth-child(3) div:nth-child(4){
+	animation: A3D4 6s linear infinite;
+}
+
+@keyframes A3D4{
+    0% {
+        background-color: white;
+    }
+    25% {
+        background-color: rgb(0, 255, 0, 0.3);
+    }
+    50% {
+        background-color: rgb(255, 0, 0, 0.3);
+    }
+    75% {
+        background-color: rgb(0, 0, 255, 0.3);
+    }
+    100% {
+        background-color: white;
+    }
+}
+
+main section:nth-child(3) div:nth-child(5){
+	animation: A3D5 6s linear infinite;
+}
+
+@keyframes A3D5{
+    0% {
+        background-color: white;
+    }
+    25% {
+        background-color: rgb(0, 0, 255, 0.3);
+    }
+    50% {
+        background-color: rgb(0, 255, 0, 0.3);
+    }
+    75% {
+        background-color: rgb(255, 0, 0, 0.3);
+    }
+    100% {
+        background-color: white;
+    }
+}
+
+main section:nth-child(3) div:nth-child(6){
+	animation: A3D6 6s linear infinite;
+}
+
+@keyframes A3D6{
+    0% {
+        background-color: white;
+    }
+    25% {
+        background-color: rgb(255, 0, 0, 0.3);
+    }
+    50% {
+        background-color: rgb(0, 0, 255, 0.3);
+    }
+    75% {
+        background-color: rgb(0, 255, 0, 0.3);
+    }
+    100% {
+        background-color: white;
+    }
+}
+
+main section:nth-child(3) p:last-child{
+	font-weight: 900;
+	padding-top: 15px;
+	margin-right: 170px;
+	transition: transform 0.3s linear;
+}
+
+main section:nth-child(3) p:last-child:hover{
+	transform: translateY(10px); color: white;
+}
+
+/*Section 4 Opmaak */
+main section:nth-child(4){
+	display: flex;
+	justify-content: center;
+
+}
+
+main section:nth-child(4) img{
+	max-width: 75%;
+}
+
+main section:nth-child(4) div{
+	padding-top: 50px;
+}
+
+main section:nth-child(4) hr{
+	margin: 0; 
+    margin-right: auto;
+	width: 50px;
+}
+
+main section:nth-child(4) p:nth-child(2){
+	font-size: 25px;
+	line-height: 50px;
+}
+
+main section:nth-child(4) p:nth-child(3){
+	font-weight: 500;
+	font-size: 40px;
+	line-height: 50px;
+}
+
+main section:nth-child(4) p:nth-child(4){
+	font-weight: 900;
+	font-size: 40px;
+	line-height: 50px;
+}
+
+main section:nth-child(4) button{
+	background-color: red;
+	color: white;
+	padding-top: 1%;
+	padding-bottom: 1%;
+	padding-left: 5%;
+	padding-right: 5%;
+	margin-top: 3%;
+	transition: transform 1s ease;
+}
+
+main section:nth-child(4) button:hover{
+	transform: translateX(20px); background-color: purple;
+}
+
+
+
+
+
+/*Footer Opmaak */
+footer{
+	display: flex;
+	flex-flow: row nowrap;
+	justify-content: space-between;
+	align-items: center;
+	font-weight: 500;
+	padding-top: 10px;
+	padding-left: 25px;
+	padding-right: 25px;
+	padding-bottom: 5px;
+	border-top: 1px black solid;
+
+}
+
+footer span:last-child{
+	color: red;
+}
+
+footer figure{
+	margin-left: auto;
+}
+
+
+/* Media queries voor tablet */
+@media screen and (max-width: 768px) {
+    header div {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    header ul li {
+        padding-right: 15px;
+    }
+    main section:nth-child(1) {
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+    main section:nth-child(1) div {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+    main section:nth-child(2) h1 {
+        padding-left: 10%;
+        padding-right: 10%;
+        font-size: 40px;
+        line-height: 60px;
+    }
+    main section:nth-child(2) div {
+        padding-right: 25%;
+    }
+    main section:nth-child(2) p {
+        padding-left: 20%;
+    }
+    main section:nth-child(3) {
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+    main section:nth-child(3) div {
+        margin-right: 10px;
+    }
+    main section:nth-child(3) p:last-child {
+        margin-right: 50px;
+    }
+    main section:nth-child(4) img {
+        max-width: 90%;
+    }
+    main section:nth-child(4) div {
+        padding-top: 30px;
+    }
+}
+
+/* Media queries voor mobiel */
+@media screen and (max-width: 480px) {
+    header div {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+    header ul li {
+        padding-right: 10px;
+    }
+    main section:nth-child(1) {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+    main section:nth-child(1) div {
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+    main section:nth-child(2) h1 {
+        padding-left: 5%;
+        padding-right: 5%;
+        font-size: 30px;
+        line-height: 50px;
+    }
+    main section:nth-child(2) div {
+        padding-right: 10%;
+    }
+    main section:nth-child(2) p {
+        padding-left: 10%;
+    }
+    main section:nth-child(3) {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+    main section:nth-child(3) div {
+        margin-right: 5px;
+    }
+    main section:nth-child(3) p:last-child {
+        margin-right: 30px;
+    }
+    main section:nth-child(4) img {
+        max-width: 100%;
+    }
+    main section:nth-child(4) div {
+        padding-top: 20px;
+    }
+}
